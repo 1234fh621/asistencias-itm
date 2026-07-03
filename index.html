@@ -124,12 +124,11 @@ El a. m./p. m. puede venir como columna separada — se maneja automáticamente.
   <div class="row-actions">
     <button class="btn btn-secondary" onclick="irPaso2()">Ajustar horarios</button>
     <button class="btn btn-primary" onclick="nuevaConsulta()">Nueva consulta</button>
-    <button class="btn btn-word" id="btnExportWord" onclick="exportarTxt()" style="display:none">
-      ⬇ Exportar a Bloc de notas
-    </button>
+    <button class="btn btn-word" id="btnExportWord" onclick="exportarTxt()" style="display:none">⬇ Exportar a PDF</button>
+    <button class="btn btn-word" id="btnGenerarMemo" onclick="generarMemo()" style="display:none">📄 Generar memo</button>
   </div>
-</div>
-</div>
+</div><!-- /card -->
+</div><!-- /sec3 -->
 
 </div><!-- /container -->
 
@@ -137,6 +136,7 @@ El a. m./p. m. puede venir como columna separada — se maneja automáticamente.
   ORDEN DE CARGA IMPORTANTE: cada módulo depende de funciones definidas
   en los anteriores (calendario → fechas → parsers → estado → análisis → UI).
 -->
+
 <script src="js/calendario.js"></script>
 <script src="js/fechas.js"></script>
 <script src="js/parser-asistencias.js"></script>
